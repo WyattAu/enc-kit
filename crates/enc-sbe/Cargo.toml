@@ -18,7 +18,7 @@ iai-callgrind.workspace = true
 workspace = true
 
 [package.metadata.layers]
-tier = "L0" # zero estate deps (enc-fixed is an in-workspace sibling): leaf position, per ADR-0024
+tier = "L1" # one estate dep: enc-fixed (the L0 primitive leaf below this crate)
 
 [package.metadata.notes]
 hot-path = "no panics, no allocation, no syscalls, no_std"
