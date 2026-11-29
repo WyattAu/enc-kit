@@ -7,7 +7,7 @@
 #![allow(clippy::cast_possible_truncation)]
 
 use enc_fixed::oracle::{naive_read_u16, naive_read_u32, naive_read_u64, naive_write_u16};
-use enc_fixed::{read_u16, read_u32, read_u64, write_u16, write_u32, write_u64, Endianness};
+use enc_fixed::{read_u16, read_u32, read_u64, write_u16, write_u64, Endianness};
 use proptest::prelude::*;
 
 fn both() -> [Endianness; 2] {
