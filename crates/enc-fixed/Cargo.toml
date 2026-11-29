@@ -1,0 +1,23 @@
+[package]
+name = "enc-fixed"
+description = "Checked fixed-width primitive reads/writes over raw buffers: both byte orders, hostile-buffer posture, no_std"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+authors.workspace = true
+
+[dependencies]
+
+[dev-dependencies]
+proptest.workspace = true
+iai-callgrind.workspace = true
+
+[lints]
+workspace = true
+
+[package.metadata.layers]
+tier = "L0" # zero estate deps: leaf position, per ADR-0024
+
+[package.metadata.notes]
+hot-path = "no panics, no allocation, no syscalls, no_std"

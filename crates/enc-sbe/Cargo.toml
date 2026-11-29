@@ -1,0 +1,24 @@
+[package]
+name = "enc-sbe"
+description = "FIX SBE frame vocabulary (header, groups, varData) over the checked primitive layer; byte order explicit per call"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+authors.workspace = true
+
+[dependencies]
+enc-fixed = { path = "../enc-fixed", version = "0.1.0" }
+
+[dev-dependencies]
+proptest.workspace = true
+iai-callgrind.workspace = true
+
+[lints]
+workspace = true
+
+[package.metadata.layers]
+tier = "L0" # zero estate deps (enc-fixed is an in-workspace sibling): leaf position, per ADR-0024
+
+[package.metadata.notes]
+hot-path = "no panics, no allocation, no syscalls, no_std"
