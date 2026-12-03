@@ -23,6 +23,9 @@
 /// forms, never optimized. Do not optimize this module; do not delete it.
 pub mod oracle;
 
+#[cfg(kani)]
+mod verify;
+
 /// Byte order of a primitive access, explicit per call, never
 /// crate-global. Matches the SBE `bigEndian` schema flag and the two
 /// corpus conventions the estate actually meets (market-data LE, network
