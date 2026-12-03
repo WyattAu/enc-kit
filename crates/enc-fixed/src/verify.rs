@@ -20,8 +20,7 @@
 
 use crate::oracle::{naive_read_u16, naive_read_u32};
 use crate::{
-    read_i64, read_u16, read_u32, read_u64, write_i64, write_u16, write_u32, write_u64,
-    Endianness,
+    read_i64, read_u16, read_u32, read_u64, write_i64, write_u16, write_u32, write_u64, Endianness,
 };
 
 /// Symbolic byte order (`Endianness` carries no `Arbitrary` impl, so

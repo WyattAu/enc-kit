@@ -163,7 +163,11 @@ fn var_data_strips_the_prefix_exactly() {
             // concrete loop bound (buffer is 12 bytes); Some ⇒ off+1+len ≤ 12
             for i in 0..12usize {
                 if i < len {
-                    assert_eq!(v.payload[i], buf[off + VARLEN_PREFIX_LEN + i], "payload byte {i}");
+                    assert_eq!(
+                        v.payload[i],
+                        buf[off + VARLEN_PREFIX_LEN + i],
+                        "payload byte {i}"
+                    );
                 }
             }
         }
