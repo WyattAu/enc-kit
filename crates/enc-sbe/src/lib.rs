@@ -19,6 +19,9 @@
 
 use enc_fixed::{read_u16, Endianness};
 
+#[cfg(kani)]
+mod verify;
+
 /// The message header is always 8 bytes: `blockLength`, `templateId`,
 /// `schemaId`, `version`, each `u16`.
 pub const HEADER_LEN: usize = 8;
