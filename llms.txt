@@ -1,0 +1,15 @@
+# enc-kit
+
+> . Part of the WyattAu estate: https://wyattsnotes.wyattau.com
+
+## Crates
+
+- [enc-fixed](https://docs.rs/enc-fixed): v?, 
+- [enc-sbe](https://docs.rs/enc-sbe): v?, 
+
+## Docs
+
+- [enc-kit site](https://enc-kit.wyattau.com/)
+- [Source](https://github.com/WyattAu/enc-kit)
+- [Wyatt's Notes hub](https://wyattsnotes.wyattau.com/)
+- [Estate tools](https://tools.wyattau.com/)
