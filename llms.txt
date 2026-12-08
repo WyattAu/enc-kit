@@ -1,11 +1,11 @@
 # enc-kit
 
-> . Part of the WyattAu estate: https://wyattsnotes.wyattau.com
+> Checked fixed-width primitive reads/writes over raw buffers: both byte orders, hostile-buffer posture, no_std. Part of the WyattAu estate: https://wyattsnotes.wyattau.com
 
 ## Crates
 
-- [enc-fixed](https://docs.rs/enc-fixed): v?, 
-- [enc-sbe](https://docs.rs/enc-sbe): v?, 
+- [enc-fixed](https://docs.rs/enc-fixed): v0.1.0, Checked fixed-width primitive reads/writes over raw buffers: both byte orders, hostile-buffer posture, no_std
+- [enc-sbe](https://docs.rs/enc-sbe): v0.1.0, FIX SBE frame vocabulary (header, groups, varData) over the checked primitive layer; byte order explicit per call
 
 ## Docs
 
