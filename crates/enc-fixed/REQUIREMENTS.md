@@ -32,3 +32,13 @@ Not claimed. The bounds checks are linear `usize` reasoning the
 Lean statement would restate slice-bounds semantics. Claim it only if
 a cross-crate wire-format theorem (e.g. SBE frame-length algebra)
 needs it.
+
+## Measurement tier
+
+| Crate | Tier | Why | MS items N/A |
+|---|---|---|---|
+| enc-fixed | T2 | Byte-layer codec; hostile-input bounds risk | MS-6 (no service or deployment to attach percentile budgets to), MS-7 (not distributed as a binary), MS-12 (no telemetry or sampling estimators) |
+
+All items not listed N/A apply at the T2 column of the measurement
+standard (MS-1 is this declaration; gating where the column marks G,
+advisory where it marks A).

@@ -33,3 +33,13 @@ the checked primitive layer already bounds; a Lean statement would
 restate slice-bounds semantics. Claim it only if a cross-crate
 frame-length algebra theorem (e.g. total frame size from blockLength +
 groups + varData) needs it.
+
+## Measurement tier
+
+| Crate | Tier | Why | MS items N/A |
+|---|---|---|---|
+| enc-sbe | T2 | Wire-format frame vocabulary; hostile-input bounds risk | MS-6 (no service or deployment to attach percentile budgets to), MS-7 (not distributed as a binary), MS-12 (no telemetry or sampling estimators) |
+
+All items not listed N/A apply at the T2 column of the measurement
+standard (MS-1 is this declaration; gating where the column marks G,
+advisory where it marks A).

@@ -13,6 +13,7 @@ enc-fixed = { path = "../enc-fixed", version = "0.1.0" }
 [dev-dependencies]
 proptest.workspace = true
 iai-callgrind.workspace = true
+alloc-kit.workspace = true
 
 [lints]
 workspace = true
