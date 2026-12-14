@@ -1,6 +1,9 @@
 //! Differential properties: optimized forms vs the forever-oracle, and
 //! round-trips across every boundary position.
 
+// proptest is native-only (rusty-fork -> wait-timeout does not compile for
+// wasm, io-lanes 2026-12-13); the unit tests still run under wasmtime.
+#![cfg(not(target_family = "wasm"))]
 #![forbid(unsafe_code)]
 // Tests are not hot paths: they may panic on failure.
 #![allow(clippy::unwrap_used, clippy::expect_used, clippy::panic)]

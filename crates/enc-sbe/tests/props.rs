@@ -1,6 +1,9 @@
 //! Differential properties for the frame vocabulary: header and group
 //! round-trips across offsets and both orders, hostile-buffer bounds.
 
+// proptest is native-only (rusty-fork -> wait-timeout does not compile for
+// wasm, io-lanes 2026-12-13); the unit tests still run under wasmtime.
+#![cfg(not(target_family = "wasm"))]
 #![forbid(unsafe_code)]
 #![allow(clippy::unwrap_used, clippy::expect_used, clippy::panic)]
 

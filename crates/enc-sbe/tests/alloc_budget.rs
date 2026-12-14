@@ -6,6 +6,9 @@
 //! frame layer's contract is zero allocation; the budget makes a
 //! regression fail CI with measured numbers instead of a vibe.
 
+// Budget-file reads need a preopened dir, which the wasmtime runner has none
+// of (io-lanes 2026-12-13): native-only.
+#![cfg(not(target_family = "wasm"))]
 #![forbid(unsafe_code)]
 #![allow(clippy::unwrap_used, clippy::expect_used, clippy::panic)]
 

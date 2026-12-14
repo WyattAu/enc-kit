@@ -9,7 +9,9 @@ authors.workspace = true
 
 [dependencies]
 
-[dev-dependencies]
+# proptest (rusty-fork -> wait-timeout) and iai-callgrind do not compile for
+# wasm (io-lanes 2026-12-13): native-only test/bench dependencies.
+[target.'cfg(not(target_family = "wasm"))'.dev-dependencies]
 proptest.workspace = true
 iai-callgrind.workspace = true
 
